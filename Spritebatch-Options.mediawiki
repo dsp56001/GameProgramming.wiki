@@ -22,6 +22,8 @@ spriteBatch.Begin();
 
 <img src="http://imamp.colum.edu/mediawiki/images/thumb/f/f2/IntroSpriteModesDemo.png/769px-IntroSpriteModesDemo.png" />
 
+<img src="https://github.com/5chdn/gltf-tiling-spec/raw/gh-pages/img/buffer-preview.png">
+
 # Options SpriteBlendMode
 # Additive Enable additive blending. http://blogs.msdn.com/etayrien/archive/2006/12/19/alpha-blending-part-3.aspx
 # AlphaBlend Enable alpha blending. http://blogs.msdn.com/etayrien/archive/2006/12/19/alpha-blending-part-2.aspx
