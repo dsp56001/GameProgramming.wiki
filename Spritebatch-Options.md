@@ -20,7 +20,7 @@ demo project
 
 spriteBatch.Begin();
 
-[[Image:IntroSpriteModesDemo.png]]
+http://imamp.colum.edu/mediawiki/index.php/File:IntroSpriteModesDemo.png
 
 # Options SpriteBlendMode
 # Additive Enable additive blending. http://blogs.msdn.com/etayrien/archive/2006/12/19/alpha-blending-part-3.aspx
